@@ -33,7 +33,7 @@ sudo -u postgres psql
 create table floorspreus ( shelves json NOT NULL, floor int NOT NULL, mincode varchar(8) NOT NULL ) ;
 
 create table booklist IF NOT EXISTS (
-    isbn INT PRIMARY KEY,
+    isbn VARCHAR(16) PRIMARY KEY,
     author VARCHAR(50),
     title VARCHAR(150),
     pub_year INT,
