@@ -12,9 +12,11 @@ create table floorspreus ( shelves json NOT NULL, floor int NOT NULL, mincode va
 
 create table booklist IF NOT EXISTS (
     isbn VARCHAR(16) PRIMARY KEY,
-    author VARCHAR(50),
-    title VARCHAR(150),
-    call_no VARCHAR(40)
+    author VARCHAR(64),
+    title VARCHAR(256),
+    call_no VARCHAR(48),
+    username VARCHAR(64),
+    PRIMARY KEY (isbn, username)
 );
 
 \q
@@ -34,10 +36,11 @@ create table floorspreus ( shelves json NOT NULL, floor int NOT NULL, mincode va
 
 create table booklist IF NOT EXISTS (
     isbn VARCHAR(16) PRIMARY KEY,
-    author VARCHAR(50),
-    title VARCHAR(150),
-    pub_year INT,
-    call_no VARCHAR(40)
+    author VARCHAR(64),
+    title VARCHAR(256),
+    call_no VARCHAR(48),
+    username VARCHAR(64),
+    PRIMARY KEY (isbn, username)
 );
 
 \q
