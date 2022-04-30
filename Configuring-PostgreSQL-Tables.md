@@ -11,7 +11,7 @@ heroku pg:psql
 create table floorspreus ( shelves json NOT NULL, floor int NOT NULL, mincode varchar(8) NOT NULL ) ;
 
 create table booklist IF NOT EXISTS (
-    isbn VARCHAR(16) PRIMARY KEY,
+    isbn VARCHAR(16),
     author VARCHAR(64),
     title VARCHAR(256),
     call_no VARCHAR(48),
